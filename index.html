@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Twin Telepathy</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Twin Telepathy Game</h1>
+        <p id="text">Click on generate</p>
+        <input type="text" placeholder="Your guess?" id="input">
+        <div class="box">
+            <h2>Guesses Correct: <span id="guess"></span></h2>
+        </div>
+        <button onclick="generate()">Generate</button>
+        <button id="guessBtn" onclick="answer()">Check the Answer</button>
+        </div>
+
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
